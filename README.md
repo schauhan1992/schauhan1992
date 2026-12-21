@@ -71,8 +71,8 @@ I design and build **multi-tenant web platforms, business automation systems, an
 ### Languages & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=schauhan1992&layout=compact&theme=dark&bg_color=0d1117&title_color=10b981&text_color=e6edf3&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=schauhan1992&show_icons=true&theme=dark&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=e6edf3&ring_color=059669&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=schauhan1992&layout=compact&theme=dark&bg_color=0d1117&title_color=10b981&text_color=e6edf3&hide_border=true&disable_animations=true&langs_count=6" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=schauhan1992&show_icons=true&theme=dark&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=e6edf3&hide_border=true&hide_rank=true&disable_animations=true" height="165" alt="GitHub Stats" />
 </div>
 
 <div align="center">
