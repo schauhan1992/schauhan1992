@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,55:064e3b,100:059669&height=165&section=header&text=Sachin%20Chauhan&fontSize=42&fontColor=edf2f7&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Multi-Tenant%20SaaS%20%E2%80%A2%20Security-First%20Systems&descSize=16&descAlignY=62&descColor=a7f3d0" width="100%" alt="Sachin Chauhan banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,55:064e3b,100:059669&height=190&section=header&text=Sachin%20Chauhan&fontSize=44&fontColor=edf2f7&fontAlignY=34&desc=Full-Stack%20Engineer%20%E2%80%A2%20Multi-Tenant%20SaaS%20%E2%80%A2%20Security-First%20Systems&descSize=16&descAlignY=56&descColor=a7f3d0" width="100%" alt="Sachin Chauhan banner" />
 
 <p>
   <a href="https://schauhan1992.github.io/vaultledger/">
@@ -60,19 +60,19 @@ I design and build **multi-tenant web platforms, business automation systems, an
 ### Engineering Principles
 
 ```text
-1. Isolation before convenience  →  Strict tenant scoping, RLS policies & encrypted local vaults
-2. Integer precision for money   →  Zero floating-point drift in ledgers and split calculations
-3. Auditability over silent edits→  Soft-deletes, field-level diffs & explicit confirmation flows
-4. Ship lean, keep it maintainable→  Clear boundaries, automated checks & zero unnecessary dependencies
+1. Isolation before convenience   →  Strict tenant scoping, RLS policies & encrypted local vaults
+2. Integer precision for money    →  Zero floating-point drift in ledgers and split calculations
+3. Auditability over silent edits →  Soft-deletes, field-level diffs & explicit confirmation flows
+4. Ship lean, keep maintainable   →  Clear boundaries, automated checks & minimal dependencies
 ```
 
 ---
 
-### Activity
+### Languages & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=schauhan1992&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0f14&title_color=10b981&icon_color=10b981&text_color=edf2f7&ring_color=059669" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=schauhan1992&layout=compact&hide_border=true&bg_color=0b0f14&title_color=10b981&text_color=edf2f7&langs_count=6" height="160" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=schauhan1992&layout=compact&theme=dark&bg_color=0d1117&title_color=10b981&text_color=e6edf3&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=schauhan1992&show_icons=true&theme=dark&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=e6edf3&ring_color=059669&hide_border=true" height="165" alt="GitHub Stats" />
 </div>
 
 <div align="center">
